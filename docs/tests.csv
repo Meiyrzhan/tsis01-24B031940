@@ -1,0 +1,13 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,US-01,Functional,Open the website,Introduction is visible,Introduction is visible,PASS,2026-12-06,Manual browser check,None
+T-02,US-02,Functional,Open education section,Education information is visible,Education information is visible,PASS,2026-12-06,Manual browser check,None
+T-03,US-03,Functional,Open subjects section,Subjects are visible,Subjects are visible,PASS,2026-12-06,Manual browser check,None
+T-04,US-04,Functional,Open activities section,Hobbies and achievements are visible,Hobbies and achievements are visible,PASS,2026-12-06,Manual browser check,None
+T-05,US-05,Functional,Open projects section,Skills and project information are visible,Skills and project information are visible,PASS,2026-12-06,Manual browser check,None
+T-06,US-06,Functional,Click Kazakh language button,Content changes to Kazakh,Content changes to Kazakh,PASS,2026-12-06,Manual browser check,None
+T-07,US-06,Functional,Click Russian language button,Content changes to Russian,Content changes to Russian,PASS,2026-12-06,Manual browser check,None
+T-08,US-06,Functional,Click English language button,Content changes to English,Content changes to English,PASS,2026-12-06,Manual browser check,None
+T-09,,Responsive,Open website at 375px width,No horizontal scrolling,No horizontal scrolling,PASS,2026-12-06,Mobile layout check,None
+T-10,,Accessibility,Inspect page title and UTF-8 metadata,Title and charset are present,Title and charset are present,PASS,2026-12-06,HTML inspection,None
+T-11,,Navigation,Click Privacy navigation link,Privacy section opens,Privacy section opens,PASS,2026-12-06,Manual browser check,None
+T-12,,Build,Run npm run build,Build completes successfully,Build completes successfully,PASS,2026-12-06,Terminal output,None

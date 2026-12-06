@@ -1,0 +1,21 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,The website must display a personal introduction,High,1
+FR-02,FR,,The website must display education information,High,1
+FR-03,FR,,The website must display completed subjects,Medium,1
+FR-04,FR,,The website must display hobbies and achievements,Medium,1
+FR-05,FR,,The website must display projects and skills,High,1
+FR-06,FR,,The website must display future plans,Medium,1
+FR-07,FR,,The website must display contact information and a privacy statement,High,2
+FR-08,FR,,The website must allow switching between Kazakh Russian and English,High,1
+NFR-01,NFR,,The website must work on desktop and mobile screens,High,1
+NFR-02,NFR,,The website must use semantic HTML,Medium,1
+NFR-03,NFR,,The website must use UTF-8 encoding,High,1
+NFR-04,NFR,,The website must load without major errors,High,2
+NFR-05,NFR,,The website must provide readable text and accessible navigation,High,2
+NFR-06,NFR,,The website must not expose private information or credentials,High,2
+US-01,US,FR-01,"Given a visitor opens the website, When the home section loads, Then the visitor sees a personal introduction",High,1
+US-02,US,FR-02,"Given a visitor opens the education section, When the section loads, Then the visitor sees university and school information",High,1
+US-03,US,FR-03,"Given a visitor opens the subjects section, When the section loads, Then the visitor sees the completed subjects",Medium,1
+US-04,US,FR-04,"Given a visitor opens the activities section, When the section loads, Then the visitor sees hobbies and achievements",Medium,1
+US-05,US,FR-05,"Given a visitor opens the projects section, When the section loads, Then the visitor sees available projects and skills",High,1
+US-06,US,FR-08,"Given a visitor selects a language, When the language button is clicked, Then the website content changes to that language",High,2

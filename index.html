@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio of a KBTU student: education, subjects, activities, projects and plans."
+    />
+    <title data-i18n="meta.title">Nurbay Meyrzhan — Student Portfolio | KBTU</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" data-i18n="name.full">Nurbay Meyrzhan</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+            <span class="visually-hidden">Menu</span>
+          </button>
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#home" data-i18n="nav.home">Home</a></li>
+            <li><a href="#education" data-i18n="nav.education">Education</a></li>
+            <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+            <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="#plans" data-i18n="nav.plans">Future Plans</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            <li><a href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="lang-switch" role="group" aria-label="Website language">
+      <div class="lang-buttons">
+        <button
+          type="button"
+          class="lang-btn"
+          data-testid="lang-kk"
+          data-lang="kk"
+          aria-pressed="false"
+          lang="kk"
+        >
+          KK
+          <span class="visually-hidden">Қазақша</span>
+        </button>
+        <button
+          type="button"
+          class="lang-btn"
+          data-testid="lang-ru"
+          data-lang="ru"
+          aria-pressed="false"
+          lang="ru"
+        >
+          RU
+          <span class="visually-hidden">Русский</span>
+        </button>
+        <button
+          type="button"
+          class="lang-btn"
+          data-testid="lang-en"
+          data-lang="en"
+          aria-pressed="true"
+          lang="en"
+        >
+          EN
+          <span class="visually-hidden">English</span>
+        </button>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- ============ HOME / INTRO ============ -->
+      <section id="home" class="hero" data-section="intro" aria-labelledby="intro-heading">
+        <div class="container hero-inner">
+          <p class="hero-greeting" data-i18n="intro.greeting">Hello, I am</p>
+          <h1 id="intro-heading" class="hero-name" data-i18n="name.full">Nurbay Meyrzhan</h1>
+          <p class="hero-role" data-i18n="intro.role">
+            Student at KBTU · Information Systems
+          </p>
+          <p class="hero-welcome" data-i18n="intro.welcome">
+            Welcome to my personal portfolio. Here you can find information about my
+            education, the subjects I have completed, my activities and projects, and
+            my plans for the future.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" data-i18n="intro.cta.projects">
+              View my projects
+            </a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="intro.cta.contact">
+              Get in touch
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ EDUCATION ============ -->
+      <section id="education" class="section" data-section="education" aria-labelledby="education-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="eyebrow" data-i18n="edu.eyebrow">Education</p>
+            <h2 id="education-heading" data-i18n="edu.title">My education path</h2>
+            <p class="section-subtitle" data-i18n="edu.subtitle">
+              Where I study and what I studied before.
+            </p>
+          </header>
+          <div class="card-grid">
+            <article class="card education-card">
+              <p class="card-tag" data-i18n="edu.kbtu.tag">University</p>
+              <h3 data-i18n="edu.kbtu.title">KBTU — Kazakh-British Technical University</h3>
+              <p class="card-meta" data-i18n="edu.kbtu.degree">
+                Information Systems
+              </p>
+              <p class="ph" data-i18n="edu.kbtu.details">
+                I am studying Information Systems — how software, data and business
+                processes work together, and how to design systems that put them
+                to good use.
+              </p>
+            </article>
+            <article class="card education-card">
+              <p class="card-tag" data-i18n="edu.school.tag">Previous school</p>
+              <h3 data-i18n="edu.school.title">Innovers Taldykorgan Private School</h3>
+              <p class="ph" data-i18n="edu.school.details">
+                I graduated from Innovers Taldykorgan Private School before joining
+                KBTU.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SUBJECTS ============ -->
+      <section id="subjects" class="section section-alt" data-section="subjects" aria-labelledby="subjects-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="eyebrow" data-i18n="subj.eyebrow">Subjects</p>
+            <h2 id="subjects-heading" data-i18n="subj.title">Subjects I study</h2>
+            <p class="section-subtitle" data-i18n="subj.subtitle">
+              School subjects I have studied.
+            </p>
+          </header>
+          <ul class="subject-list">
+            <li class="card subject-card">
+              <h3 data-i18n="subj.1.title">Mathematics</h3>
+            </li>
+            <li class="card subject-card">
+              <h3 data-i18n="subj.2.title">Informatics</h3>
+            </li>
+            <li class="card subject-card">
+              <h3 data-i18n="subj.3.title">History</h3>
+            </li>
+            <li class="card subject-card">
+              <h3 data-i18n="subj.4.title">Physical Education</h3>
+            </li>
+            <li class="card subject-card">
+              <h3 data-i18n="subj.5.title">Reading Literacy</h3>
+            </li>
+            <li class="card subject-card">
+              <h3 data-i18n="subj.6.title">Mathematical Literacy</h3>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ ACTIVITIES ============ -->
+      <section id="activities" class="section" data-section="activities" aria-labelledby="activities-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="eyebrow" data-i18n="act.eyebrow">Activities</p>
+            <h2 id="activities-heading" data-i18n="act.title">Beyond the classroom</h2>
+            <p class="section-subtitle" data-i18n="act.subtitle">
+              Hobbies, achievements and extracurricular activities.
+            </p>
+          </header>
+          <div class="card-grid three-col">
+            <article class="card">
+              <h3 data-i18n="act.hobbies.title">Hobbies</h3>
+              <ul class="plain-list">
+                <li data-i18n="act.hobbies.1">Robotics</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3 data-i18n="act.ach.title">Achievements</h3>
+              <ul class="plain-list">
+                <li data-i18n="act.ach.1">
+                  Second place in several robotics competitions
+                </li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3 data-i18n="act.extra.title">Extracurricular activities</h3>
+              <ul class="plain-list">
+                <li data-i18n="act.extra.1">
+                  Building and programming robots as a hobby
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section id="projects" class="section section-alt" data-section="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="eyebrow" data-i18n="proj.eyebrow">Projects</p>
+            <h2 id="projects-heading" data-i18n="proj.title">Skills I am building</h2>
+            <p class="section-subtitle" data-i18n="proj.subtitle">
+              Technologies I am currently learning.
+            </p>
+          </header>
+          <div class="card-grid">
+            <article class="card project-card">
+              <h3>Python</h3>
+              <p data-i18n="skills.python">
+                Developing my programming skills — learning the fundamentals of the
+                language and practising with small exercises.
+              </p>
+            </article>
+            <article class="card project-card">
+              <h3>SQL</h3>
+              <p data-i18n="skills.sql">
+                Learning how to query and manage databases, and how data is stored
+                and organized.
+              </p>
+            </article>
+          </div>
+          <p class="section-note" data-i18n="proj.note">
+            I am currently developing my technical skills and working toward my
+            first projects, which I will add here as they are completed.
+          </p>
+          <div class="skills-block">
+            <h3 data-i18n="skills.title">Technical skills</h3>
+            <ul class="tag-list skills">
+              <li>Python</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FUTURE PLANS ============ -->
+      <section id="plans" class="section" data-section="plans" aria-labelledby="plans-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="eyebrow" data-i18n="plans.eyebrow">Future plans</p>
+            <h2 id="plans-heading" data-i18n="plans.title">Where I am heading</h2>
+            <p class="section-subtitle" data-i18n="plans.subtitle">
+              My academic and professional goals.
+            </p>
+          </header>
+          <div class="card-grid two-col">
+            <article class="card">
+              <h3 data-i18n="plans.academic.title">Academic goals</h3>
+              <p data-i18n="plans.academic.text">
+                I am deepening my knowledge in Information Systems and strengthening
+                my programming and database skills through my studies.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="plans.career.title">Professional goals</h3>
+              <p data-i18n="plans.career.text">
+                I am interested in exploring careers in Data Science and Data
+                Analytics. I have not made a final decision yet, but I am excited
+                to learn more about working with data.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="contact" class="section section-alt" data-section="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+            <h2 id="contact-heading" data-i18n="contact.title">Get in touch</h2>
+            <p class="section-subtitle" data-i18n="contact.subtitle">
+              The best ways to reach me.
+            </p>
+          </header>
+          <ul class="contact-list">
+            <li class="card contact-card">
+              <span class="contact-label" data-i18n="contact.email.label">Email</span>
+              <a href="mailto:meyrzhan214@gmail.com">meyrzhan214@gmail.com</a>
+            </li>
+            <li class="card contact-card">
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/Meiyrzhan" target="_blank" rel="noopener noreferrer">github.com/Meiyrzhan</a>
+            </li>
+            <li class="card contact-card">
+              <span class="contact-label">Telegram</span>
+              <a href="https://t.me/tsudq" target="_blank" rel="noopener noreferrer">@tsudq</a>
+            </li>
+          </ul>
+          <p class="section-note" data-i18n="contact.note">
+            I am most reachable by email and Telegram.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ PRIVACY ============ -->
+      <section id="privacy" class="section" data-section="privacy" aria-labelledby="privacy-heading">
+        <div class="container narrow">
+          <header class="section-header">
+            <p class="eyebrow" data-i18n="privacy.eyebrow">Privacy</p>
+            <h2 id="privacy-heading" data-i18n="privacy.title">Privacy statement</h2>
+          </header>
+          <div class="card privacy-card">
+            <p data-i18n="privacy.text1">
+              This website does not publish private personal information. Personal
+              details such as phone numbers, home addresses and identification
+              documents are never shown. All personal information on this page is
+              stored only as placeholders until the owner decides to publish it.
+            </p>
+            <p data-i18n="privacy.text2">
+              This portfolio is a public page, so please add your own information
+              only if you are comfortable making it visible to everyone.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p data-i18n="footer.built">Built with HTML, CSS and JavaScript.</p>
+        <p>
+          © <span id="year">2026</span> · <span data-i18n="name.full">Nurbay Meyrzhan</span> ·
+          <span data-i18n="footer.rights">All rights reserved.</span>
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
